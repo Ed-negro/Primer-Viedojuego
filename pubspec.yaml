@@ -1,0 +1,26 @@
+name: doom2d
+description: "DOOM 2D - juego top-down estilo retro hecho en Flutter."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Descomenta y ajusta estas líneas si agregas imágenes o sonidos en assets/
+  # assets:
+  #   - assets/images/
+  #   - assets/audio/

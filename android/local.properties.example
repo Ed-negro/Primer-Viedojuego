@@ -1,0 +1,11 @@
+# Este archivo lo genera Android Studio automáticamente al abrir el proyecto.
+# Si necesitas crearlo a mano, debe verse así (ajusta las rutas a tu sistema):
+#
+# sdk.dir=/Users/tu_usuario/Library/Android/sdk          (macOS)
+# sdk.dir=C\:\\Users\\tu_usuario\\AppData\\Local\\Android\\sdk  (Windows)
+# sdk.dir=/home/tu_usuario/Android/Sdk                    (Linux)
+#
+# flutter.sdk=/ruta/a/tu/flutter
+#
+# Copia este contenido (sin el "#") a un archivo llamado "local.properties"
+# en esta misma carpeta (android/) si Android Studio no lo crea solo.
